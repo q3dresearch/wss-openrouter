@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+opencode.data.usage,https://opencode.ai/data/index.json,2026-12-01T11:09:38Z,200,application/json,191023,f36a9590ecb8b0bb69912439dce7353371980179d76e586d9e1b5142e482eb18,,"Tue, 01 Dec 2026 11:08:30 GMT",changed,raw/opencode.data.usage/2026/12/20261201T110938Z-f36a9590ecb8.json.gz,,

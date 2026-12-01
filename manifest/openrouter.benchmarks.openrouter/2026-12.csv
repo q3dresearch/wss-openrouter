@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+openrouter.benchmarks.openrouter,https://openrouter.ai/api/v1/benchmarks?source=openrouter&max_results=100,2026-12-01T11:09:30Z,200,application/json,31358,9b3027689d7fc0d8c23e89dbe48085bab886e43767e16a15d63abadc54951c74,,,changed,raw/openrouter.benchmarks.openrouter/2026/12/20261201T110930Z-9b3027689d7f.json.gz,,

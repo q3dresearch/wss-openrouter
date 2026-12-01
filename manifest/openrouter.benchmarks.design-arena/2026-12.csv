@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+openrouter.benchmarks.design-arena,https://openrouter.ai/api/v1/benchmarks?source=design-arena&max_results=100,2026-12-01T11:09:28Z,200,application/json,37934,01ac16851f5aac45604d41868072447769717af603da1b9d88573cca4d14a731,,,changed,raw/openrouter.benchmarks.design-arena/2026/12/20261201T110928Z-01ac16851f5a.json.gz,,

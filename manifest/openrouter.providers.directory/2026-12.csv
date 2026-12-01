@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+openrouter.providers.directory,https://openrouter.ai/api/v1/providers,2026-12-01T11:09:27Z,200,application/json,29322,b8b0381ac5690d57d1b67cb546164325858d961717046c6d956474671f775604,,,changed,raw/openrouter.providers.directory/2026/12/20261201T110927Z-b8b0381ac569.json.gz,,
