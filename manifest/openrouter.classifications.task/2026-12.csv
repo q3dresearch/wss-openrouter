@@ -1,2 +1,3 @@
 source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
 openrouter.classifications.task,https://openrouter.ai/api/v1/classifications/task?window=7d,2026-12-01T11:09:30Z,200,application/json,31846,e1045f7c3dd9fd48081dc9c7c9d1eb8cc5163a1d59331fbe5261cbaaaa575386,,,changed,raw/openrouter.classifications.task/2026/12/20261201T110930Z-e1045f7c3dd9.json.gz,,
+openrouter.classifications.task,https://openrouter.ai/api/v1/classifications/task?window=7d,2026-12-08T07:51:08Z,200,application/json,32054,87085ea92b672f4633282ea11ec0cda178e28f8d86d8231d631e5db3d46ece5c,,,changed,raw/openrouter.classifications.task/2026/12/20261208T075108Z-87085ea92b67.json.gz,,
