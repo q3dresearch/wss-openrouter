@@ -3,9 +3,9 @@
 <desc>Small-multiple trend charts of OpenRouter token share by workload, split by macro category.</desc>
 <rect width="1060.0" height="820.0" fill="#fcfcfb"/>
 <text x="24.0" y="30.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">What people actually ask models to do</text>
-<text x="24.0" y="50.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" style="">Share of all OpenRouter tokens over 16 weekly captures, split by macro category</text>
+<text x="24.0" y="50.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" style="">Share of all OpenRouter tokens over 17 weekly captures, split by macro category</text>
 <text x="24.0" y="70.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="">Each line is one workload. The y scale differs by panel; the current share is labelled at the right.</text>
-<text x="24.0" y="90.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="12" fill="#52514e" text-anchor="start" font-weight="600" style="">Code 30% · Agent 34% · General 29% · Data 7%</text>
+<text x="24.0" y="90.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="12" fill="#52514e" text-anchor="start" font-weight="600" style="">Code 30% · Agent 37% · General 27% · Data 6%</text>
 <circle cx="29.0" cy="110" r="5" fill="#2a78d6"/>
 <text x="39.0" y="114.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#52514e" text-anchor="start" font-weight="normal" style="">Code</text>
 <circle cx="88.4" cy="110" r="5" fill="#eb6834"/>
@@ -14,7 +14,7 @@
 <text x="164.4" y="114.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#52514e" text-anchor="start" font-weight="normal" style="">General</text>
 <circle cx="233.6" cy="110" r="5" fill="#4a3aa7"/>
 <text x="243.6" y="114.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#52514e" text-anchor="start" font-weight="normal" style="">Data</text>
-<text x="72.0" y="136.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="13" fill="#2a78d6" text-anchor="start" font-weight="600" style="">Code · 29.9% of tokens</text>
+<text x="72.0" y="136.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="13" fill="#2a78d6" text-anchor="start" font-weight="600" style="">Code · 30.3% of tokens</text>
 <line x1="72.0" y1="154.0" x2="72.0" y2="330.0" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="72.0" y1="330.0" x2="389.0" y2="330.0" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="72.0" y1="330.0" x2="389.0" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
@@ -24,39 +24,40 @@
 <line x1="72.0" y1="154.0" x2="389.0" y2="154.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="64.0" y="157.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="end" font-weight="normal" style="font-variant-numeric: tabular-nums;">16.7%</text>
 <line x1="72.0" y1="154.0" x2="72.0" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="93.1" y1="154.0" x2="93.1" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="114.3" y1="154.0" x2="114.3" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="135.4" y1="154.0" x2="135.4" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="156.5" y1="154.0" x2="156.5" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="177.7" y1="154.0" x2="177.7" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="198.8" y1="154.0" x2="198.8" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="219.9" y1="154.0" x2="219.9" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="241.1" y1="154.0" x2="241.1" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="262.2" y1="154.0" x2="262.2" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="283.3" y1="154.0" x2="283.3" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="304.5" y1="154.0" x2="304.5" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="325.6" y1="154.0" x2="325.6" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="346.7" y1="154.0" x2="346.7" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="367.9" y1="154.0" x2="367.9" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="91.8" y1="154.0" x2="91.8" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="111.6" y1="154.0" x2="111.6" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="131.4" y1="154.0" x2="131.4" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="151.2" y1="154.0" x2="151.2" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="171.1" y1="154.0" x2="171.1" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="190.9" y1="154.0" x2="190.9" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="210.7" y1="154.0" x2="210.7" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="230.5" y1="154.0" x2="230.5" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="250.3" y1="154.0" x2="250.3" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="270.1" y1="154.0" x2="270.1" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="289.9" y1="154.0" x2="289.9" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="309.8" y1="154.0" x2="309.8" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="329.6" y1="154.0" x2="329.6" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="349.4" y1="154.0" x2="349.4" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="369.2" y1="154.0" x2="369.2" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
 <line x1="389.0" y1="154.0" x2="389.0" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="230.5" y="348.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="middle" font-weight="normal" style="">trailing 7 days</text>
-<polyline points="72.0,198.4 93.1,188.9 114.3,185.7 135.4,197.3 156.5,201.5 177.7,202.6 198.8,204.7 219.9,199.4 241.1,232.1 262.2,236.3 283.3,238.4 304.5,226.8 325.6,235.2 346.7,226.8 367.9,213.1 389.0,228.9" fill="none" stroke="#2a78d6" stroke-width="2.1" stroke-opacity="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="72.0,198.4 91.8,188.9 111.6,185.7 131.4,197.3 151.2,201.5 171.1,202.6 190.9,204.7 210.7,199.4 230.5,232.1 250.3,236.3 270.1,238.4 289.9,226.8 309.8,235.2 329.6,226.8 349.4,213.1 369.2,228.9 389.0,228.9" fill="none" stroke="#2a78d6" stroke-width="2.1" stroke-opacity="0.95" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="389.0" cy="228.9" r="3.4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="72.0,248.9 93.1,253.1 114.3,252.1 135.4,252.1 156.5,258.4 177.7,254.2 198.8,257.3 219.9,261.6 241.1,270.0 262.2,274.2 283.3,274.2 304.5,265.8 325.6,273.1 346.7,270.0 367.9,274.2 389.0,273.1" fill="none" stroke="#2a78d6" stroke-width="2.1" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="389.0" cy="273.1" r="3.4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="72.0,274.2 93.1,270.0 114.3,267.9 135.4,267.9 156.5,267.9 177.7,271.0 198.8,272.1 219.9,278.4 241.1,278.4 262.2,279.5 283.3,281.6 304.5,280.5 325.6,280.5 346.7,264.7 367.9,268.9 389.0,276.3" fill="none" stroke="#2a78d6" stroke-width="2.1" stroke-opacity="0.63" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="389.0" cy="276.3" r="3.4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="72.0,304.7 93.1,303.7 114.3,303.7 135.4,300.5 156.5,295.3 177.7,292.1 198.8,301.6 219.9,301.6 241.1,299.5 262.2,299.5 283.3,300.5 304.5,297.4 325.6,288.9 346.7,298.4 367.9,300.5 389.0,293.1" fill="none" stroke="#2a78d6" stroke-width="2.1" stroke-opacity="0.47" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="72.0,274.2 91.8,270.0 111.6,267.9 131.4,267.9 151.2,267.9 171.1,271.0 190.9,272.1 210.7,278.4 230.5,278.4 250.3,279.5 270.1,281.6 289.9,280.5 309.8,280.5 329.6,264.7 349.4,268.9 369.2,276.3 389.0,271.0" fill="none" stroke="#2a78d6" stroke-width="2.1" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="389.0" cy="271.0" r="3.4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="72.0,248.9 91.8,253.1 111.6,252.1 131.4,252.1 151.2,258.4 171.1,254.2 190.9,257.3 210.7,261.6 230.5,270.0 250.3,274.2 270.1,274.2 289.9,265.8 309.8,273.1 329.6,270.0 349.4,274.2 369.2,273.1 389.0,274.2" fill="none" stroke="#2a78d6" stroke-width="2.1" stroke-opacity="0.63" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="389.0" cy="274.2" r="3.4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="72.0,304.7 91.8,303.7 111.6,303.7 131.4,300.5 151.2,295.3 171.1,292.1 190.9,301.6 210.7,301.6 230.5,299.5 250.3,299.5 270.1,300.5 289.9,297.4 309.8,288.9 329.6,298.4 349.4,300.5 369.2,293.1 389.0,293.1" fill="none" stroke="#2a78d6" stroke-width="2.1" stroke-opacity="0.47" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="389.0" cy="293.1" r="3.4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
 <line x1="391.0" y1="228.9" x2="396.0" y2="228.9" stroke="#c3c2b7" stroke-width="1"/>
 <text x="399.0" y="232.4" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Code · General impl  9.6%</text>
-<line x1="391.0" y1="273.1" x2="396.0" y2="273.1" stroke="#c3c2b7" stroke-width="1"/>
-<text x="399.0" y="276.6" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Code · Debugging  5.4%</text>
-<line x1="391.0" y1="276.3" x2="396.0" y2="288.1" stroke="#c3c2b7" stroke-width="1"/>
-<text x="399.0" y="291.6" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Code · File read write  5.1%</text>
-<line x1="391.0" y1="293.1" x2="396.0" y2="303.1" stroke="#c3c2b7" stroke-width="1"/>
-<text x="399.0" y="306.6" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Code · Review security  3.5%</text>
-<text x="571.0" y="136.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="13" fill="#eb6834" text-anchor="start" font-weight="600" style="">Agent · 34.0% of tokens</text>
+<line x1="391.0" y1="271.0" x2="396.0" y2="271.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="399.0" y="274.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Code · File read write  5.6%</text>
+<line x1="391.0" y1="274.2" x2="396.0" y2="286.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="399.0" y="289.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Code · Debugging  5.3%</text>
+<line x1="391.0" y1="293.1" x2="396.0" y2="301.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="399.0" y="304.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Code · Review security  3.5%</text>
+<text x="571.0" y="136.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="13" fill="#eb6834" text-anchor="start" font-weight="600" style="">Agent · 36.7% of tokens</text>
 <line x1="571.0" y1="154.0" x2="571.0" y2="330.0" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="571.0" y1="330.0" x2="888.0" y2="330.0" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="571.0" y1="330.0" x2="888.0" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
@@ -66,39 +67,40 @@
 <line x1="571.0" y1="154.0" x2="888.0" y2="154.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="563.0" y="157.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="end" font-weight="normal" style="font-variant-numeric: tabular-nums;">29.9%</text>
 <line x1="571.0" y1="154.0" x2="571.0" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="592.1" y1="154.0" x2="592.1" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="613.3" y1="154.0" x2="613.3" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="634.4" y1="154.0" x2="634.4" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="655.5" y1="154.0" x2="655.5" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="676.7" y1="154.0" x2="676.7" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="697.8" y1="154.0" x2="697.8" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="718.9" y1="154.0" x2="718.9" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="740.1" y1="154.0" x2="740.1" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="761.2" y1="154.0" x2="761.2" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="782.3" y1="154.0" x2="782.3" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="803.5" y1="154.0" x2="803.5" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="824.6" y1="154.0" x2="824.6" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="845.7" y1="154.0" x2="845.7" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="866.9" y1="154.0" x2="866.9" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="590.8" y1="154.0" x2="590.8" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="610.6" y1="154.0" x2="610.6" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="630.4" y1="154.0" x2="630.4" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="650.2" y1="154.0" x2="650.2" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="670.1" y1="154.0" x2="670.1" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="689.9" y1="154.0" x2="689.9" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="709.7" y1="154.0" x2="709.7" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="729.5" y1="154.0" x2="729.5" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="749.3" y1="154.0" x2="749.3" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="769.1" y1="154.0" x2="769.1" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="788.9" y1="154.0" x2="788.9" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="808.8" y1="154.0" x2="808.8" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="828.6" y1="154.0" x2="828.6" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="848.4" y1="154.0" x2="848.4" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="868.2" y1="154.0" x2="868.2" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
 <line x1="888.0" y1="154.0" x2="888.0" y2="330.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="729.5" y="348.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="middle" font-weight="normal" style="">trailing 7 days</text>
-<polyline points="571.0,191.6 592.1,187.5 613.3,186.3 634.4,186.3 655.5,185.7 676.7,188.7 697.8,191.6 718.9,200.5 740.1,198.7 761.2,196.3 782.3,205.8 803.5,201.0 824.6,202.8 845.7,186.9 866.9,198.1 888.0,195.7" fill="none" stroke="#eb6834" stroke-width="2.1" stroke-opacity="0.95" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="888.0" cy="195.7" r="3.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="571.0,288.2 592.1,290.0 613.3,290.5 634.4,291.1 655.5,285.2 676.7,282.3 697.8,281.1 718.9,286.4 740.1,284.1 761.2,281.7 782.3,285.2 803.5,284.1 824.6,285.2 845.7,284.7 866.9,283.5 888.0,281.1" fill="none" stroke="#eb6834" stroke-width="2.1" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="888.0" cy="281.1" r="3.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="571.0,322.9 592.1,323.5 613.3,323.5 634.4,322.9 655.5,322.9 676.7,322.3 697.8,321.8 718.9,322.3 740.1,322.3 761.2,322.9 782.3,322.9 803.5,322.3 824.6,322.9 845.7,322.3 866.9,322.3 888.0,321.8" fill="none" stroke="#eb6834" stroke-width="2.1" stroke-opacity="0.63" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="888.0" cy="321.8" r="3.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="571.0,324.7 592.1,324.7 613.3,324.7 634.4,325.3 655.5,324.7 676.7,325.3 697.8,325.3 718.9,325.3 740.1,324.7 761.2,325.3 782.3,325.3 803.5,325.3 824.6,324.7 845.7,325.3 866.9,326.5 888.0,325.3" fill="none" stroke="#eb6834" stroke-width="2.1" stroke-opacity="0.47" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="888.0" cy="325.3" r="3.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
-<line x1="890.0" y1="195.7" x2="895.0" y2="187.0" stroke="#c3c2b7" stroke-width="1"/>
-<text x="898.0" y="190.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Agent · Workflow executio  22.8%</text>
-<line x1="890.0" y1="281.1" x2="895.0" y2="272.4" stroke="#c3c2b7" stroke-width="1"/>
-<text x="898.0" y="275.9" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Agent · Multi step planni  8.3%</text>
-<line x1="890.0" y1="321.8" x2="895.0" y2="313.0" stroke="#c3c2b7" stroke-width="1"/>
-<text x="898.0" y="316.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Agent · Tool dispatch  1.4%</text>
-<line x1="890.0" y1="325.3" x2="895.0" y2="328.0" stroke="#c3c2b7" stroke-width="1"/>
-<text x="898.0" y="331.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Agent · Web search  0.8%</text>
-<text x="72.0" y="438.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="13" fill="#1baf7a" text-anchor="start" font-weight="600" style="">General · 29.1% of tokens</text>
+<polyline points="571.0,191.6 590.8,187.5 610.6,186.3 630.4,186.3 650.2,185.7 670.1,188.7 689.9,191.6 709.7,200.5 729.5,198.7 749.3,196.3 769.1,205.8 788.9,201.0 808.8,202.8 828.6,186.9 848.4,198.1 868.2,195.7 888.0,186.3" fill="none" stroke="#eb6834" stroke-width="2.1" stroke-opacity="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="888.0" cy="186.3" r="3.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="571.0,288.2 590.8,290.0 610.6,290.5 630.4,291.1 650.2,285.2 670.1,282.3 689.9,281.1 709.7,286.4 729.5,284.1 749.3,281.7 769.1,285.2 788.9,284.1 808.8,285.2 828.6,284.7 848.4,283.5 868.2,281.1 888.0,275.8" fill="none" stroke="#eb6834" stroke-width="2.1" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="888.0" cy="275.8" r="3.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="571.0,322.9 590.8,323.5 610.6,323.5 630.4,322.9 650.2,322.9 670.1,322.3 689.9,321.8 709.7,322.3 729.5,322.3 749.3,322.9 769.1,322.9 788.9,322.3 808.8,322.9 828.6,322.3 848.4,322.3 868.2,321.8 888.0,319.4" fill="none" stroke="#eb6834" stroke-width="2.1" stroke-opacity="0.63" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="888.0" cy="319.4" r="3.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="571.0,324.7 590.8,324.7 610.6,324.7 630.4,325.3 650.2,324.7 670.1,325.3 689.9,325.3 709.7,325.3 729.5,324.7 749.3,325.3 769.1,325.3 788.9,325.3 808.8,324.7 828.6,325.3 848.4,326.5 868.2,325.3 888.0,325.9" fill="none" stroke="#eb6834" stroke-width="2.1" stroke-opacity="0.47" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="888.0" cy="325.9" r="3.4" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<line x1="890.0" y1="186.3" x2="895.0" y2="179.9" stroke="#c3c2b7" stroke-width="1"/>
+<text x="898.0" y="183.4" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Agent · Workflow executio  24.4%</text>
+<line x1="890.0" y1="275.8" x2="895.0" y2="269.4" stroke="#c3c2b7" stroke-width="1"/>
+<text x="898.0" y="272.9" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Agent · Multi step planni  9.2%</text>
+<line x1="890.0" y1="319.4" x2="895.0" y2="313.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="898.0" y="316.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Agent · Tool dispatch  1.8%</text>
+<line x1="890.0" y1="325.9" x2="895.0" y2="328.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="898.0" y="331.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Agent · Web search  0.7%</text>
+<text x="72.0" y="438.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="13" fill="#1baf7a" text-anchor="start" font-weight="600" style="">General · 26.6% of tokens</text>
 <line x1="72.0" y1="456.0" x2="72.0" y2="632.0" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="72.0" y1="632.0" x2="389.0" y2="632.0" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="72.0" y1="632.0" x2="389.0" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
@@ -108,44 +110,45 @@
 <line x1="72.0" y1="456.0" x2="389.0" y2="456.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="64.0" y="459.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="end" font-weight="normal" style="font-variant-numeric: tabular-nums;">16.0%</text>
 <line x1="72.0" y1="456.0" x2="72.0" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="93.1" y1="456.0" x2="93.1" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="114.3" y1="456.0" x2="114.3" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="135.4" y1="456.0" x2="135.4" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="156.5" y1="456.0" x2="156.5" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="177.7" y1="456.0" x2="177.7" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="198.8" y1="456.0" x2="198.8" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="219.9" y1="456.0" x2="219.9" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="241.1" y1="456.0" x2="241.1" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="262.2" y1="456.0" x2="262.2" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="283.3" y1="456.0" x2="283.3" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="304.5" y1="456.0" x2="304.5" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="325.6" y1="456.0" x2="325.6" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="346.7" y1="456.0" x2="346.7" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="367.9" y1="456.0" x2="367.9" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="91.8" y1="456.0" x2="91.8" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="111.6" y1="456.0" x2="111.6" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="131.4" y1="456.0" x2="131.4" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="151.2" y1="456.0" x2="151.2" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="171.1" y1="456.0" x2="171.1" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="190.9" y1="456.0" x2="190.9" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="210.7" y1="456.0" x2="210.7" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="230.5" y1="456.0" x2="230.5" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="250.3" y1="456.0" x2="250.3" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="270.1" y1="456.0" x2="270.1" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="289.9" y1="456.0" x2="289.9" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="309.8" y1="456.0" x2="309.8" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="329.6" y1="456.0" x2="329.6" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="349.4" y1="456.0" x2="349.4" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="369.2" y1="456.0" x2="369.2" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
 <line x1="389.0" y1="456.0" x2="389.0" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="230.5" y="650.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="middle" font-weight="normal" style="">trailing 7 days</text>
-<polyline points="72.0,571.4 93.1,570.3 114.3,572.5 135.4,569.2 156.5,567.0 177.7,559.3 198.8,552.7 219.9,556.0 241.1,530.7 262.2,508.7 283.3,487.7 304.5,517.5 325.6,501.0 346.7,520.8 367.9,493.2 389.0,495.4" fill="none" stroke="#1baf7a" stroke-width="2.1" stroke-opacity="0.95" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="389.0" cy="495.4" r="3.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="72.0,622.1 93.1,623.2 114.3,623.2 135.4,622.1 156.5,623.2 177.7,619.9 198.8,617.7 219.9,618.8 241.1,614.4 262.2,606.7 283.3,603.4 304.5,605.6 325.6,607.8 346.7,607.8 367.9,605.6 389.0,597.9" fill="none" stroke="#1baf7a" stroke-width="2.1" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="72.0,571.4 91.8,570.3 111.6,572.5 131.4,569.2 151.2,567.0 171.1,559.3 190.9,552.7 210.7,556.0 230.5,530.7 250.3,508.7 270.1,487.7 289.9,517.5 309.8,501.0 329.6,520.8 349.4,493.2 369.2,495.4 389.0,516.4" fill="none" stroke="#1baf7a" stroke-width="2.1" stroke-opacity="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="389.0" cy="516.4" r="3.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="72.0,622.1 91.8,623.2 111.6,623.2 131.4,622.1 151.2,623.2 171.1,619.9 190.9,617.7 210.7,618.8 230.5,614.4 250.3,606.7 270.1,603.4 289.9,605.6 309.8,607.8 329.6,607.8 349.4,605.6 369.2,597.9 389.0,597.9" fill="none" stroke="#1baf7a" stroke-width="2.1" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="389.0" cy="597.9" r="3.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="72.0,591.3 93.1,595.7 114.3,596.8 135.4,597.9 156.5,600.1 177.7,600.1 198.8,602.3 219.9,601.2 241.1,600.1 262.2,601.2 283.3,603.4 304.5,603.4 325.6,601.2 346.7,607.8 367.9,603.4 389.0,599.0" fill="none" stroke="#1baf7a" stroke-width="2.1" stroke-opacity="0.63" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="389.0" cy="599.0" r="3.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="72.0,607.8 93.1,605.6 114.3,605.6 135.4,607.8 156.5,605.6 177.7,607.8 198.8,602.3 219.9,600.1 241.1,599.0 262.2,605.6 283.3,607.8 304.5,604.5 325.6,604.5 346.7,599.0 367.9,606.7 389.0,606.7" fill="none" stroke="#1baf7a" stroke-width="2.1" stroke-opacity="0.47" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="389.0" cy="606.7" r="3.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
-<line x1="391.0" y1="495.4" x2="396.0" y2="495.4" stroke="#c3c2b7" stroke-width="1"/>
-<text x="399.0" y="498.9" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Classification tagging  12.4%</text>
+<polyline points="72.0,591.3 91.8,595.7 111.6,596.8 131.4,597.9 151.2,600.1 171.1,600.1 190.9,602.3 210.7,601.2 230.5,600.1 250.3,601.2 270.1,603.4 289.9,603.4 309.8,601.2 329.6,607.8 349.4,603.4 369.2,599.0 389.0,601.2" fill="none" stroke="#1baf7a" stroke-width="2.1" stroke-opacity="0.63" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="389.0" cy="601.2" r="3.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="72.0,605.6 91.8,606.7 111.6,606.7 131.4,606.7 151.2,605.6 171.1,607.8 190.9,608.9 210.7,595.7 230.5,591.3 250.3,593.5 270.1,590.2 289.9,585.7 309.8,590.2 329.6,606.7 349.4,605.6 369.2,606.7 389.0,605.6" fill="none" stroke="#1baf7a" stroke-width="2.1" stroke-opacity="0.47" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="389.0" cy="605.6" r="3.4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="1.5"/>
+<line x1="391.0" y1="516.4" x2="396.0" y2="516.4" stroke="#c3c2b7" stroke-width="1"/>
+<text x="399.0" y="519.9" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Classification tagging  10.5%</text>
 <line x1="391.0" y1="597.9" x2="396.0" y2="597.9" stroke="#c3c2b7" stroke-width="1"/>
 <text x="399.0" y="601.4" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Security audit  3.1%</text>
-<line x1="391.0" y1="599.0" x2="396.0" y2="612.9" stroke="#c3c2b7" stroke-width="1"/>
-<text x="399.0" y="616.4" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Roleplay fiction  3.0%</text>
-<line x1="391.0" y1="606.7" x2="396.0" y2="627.9" stroke="#c3c2b7" stroke-width="1"/>
-<text x="399.0" y="631.4" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Content writing  2.3%</text>
+<line x1="391.0" y1="601.2" x2="396.0" y2="612.9" stroke="#c3c2b7" stroke-width="1"/>
+<text x="399.0" y="616.4" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Roleplay fiction  2.8%</text>
+<line x1="391.0" y1="605.6" x2="396.0" y2="627.9" stroke="#c3c2b7" stroke-width="1"/>
+<text x="399.0" y="631.4" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Qa knowledge  2.4%</text>
 <text x="72.0" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">08-31</text>
-<text x="114.3" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">09-07</text>
-<text x="156.5" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">09-21</text>
-<text x="198.8" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">10-05</text>
-<text x="389.0" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">12-07</text>
-<text x="571.0" y="438.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="13" fill="#4a3aa7" text-anchor="start" font-weight="600" style="">Data · 6.9% of tokens</text>
+<text x="111.6" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">09-07</text>
+<text x="151.2" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">09-21</text>
+<text x="190.9" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">10-05</text>
+<text x="389.0" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">12-14</text>
+<text x="571.0" y="438.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="13" fill="#4a3aa7" text-anchor="start" font-weight="600" style="">Data · 6.3% of tokens</text>
 <line x1="571.0" y1="456.0" x2="571.0" y2="632.0" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="571.0" y1="632.0" x2="888.0" y2="632.0" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="571.0" y1="632.0" x2="888.0" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
@@ -155,36 +158,37 @@
 <line x1="571.0" y1="456.0" x2="888.0" y2="456.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="563.0" y="459.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="end" font-weight="normal" style="font-variant-numeric: tabular-nums;">6.7%</text>
 <line x1="571.0" y1="456.0" x2="571.0" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="592.1" y1="456.0" x2="592.1" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="613.3" y1="456.0" x2="613.3" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="634.4" y1="456.0" x2="634.4" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="655.5" y1="456.0" x2="655.5" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="676.7" y1="456.0" x2="676.7" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="697.8" y1="456.0" x2="697.8" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="718.9" y1="456.0" x2="718.9" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="740.1" y1="456.0" x2="740.1" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="761.2" y1="456.0" x2="761.2" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="782.3" y1="456.0" x2="782.3" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="803.5" y1="456.0" x2="803.5" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="824.6" y1="456.0" x2="824.6" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="845.7" y1="456.0" x2="845.7" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
-<line x1="866.9" y1="456.0" x2="866.9" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="590.8" y1="456.0" x2="590.8" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="610.6" y1="456.0" x2="610.6" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="630.4" y1="456.0" x2="630.4" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="650.2" y1="456.0" x2="650.2" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="670.1" y1="456.0" x2="670.1" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="689.9" y1="456.0" x2="689.9" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="709.7" y1="456.0" x2="709.7" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="729.5" y1="456.0" x2="729.5" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="749.3" y1="456.0" x2="749.3" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="769.1" y1="456.0" x2="769.1" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="788.9" y1="456.0" x2="788.9" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="808.8" y1="456.0" x2="808.8" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="828.6" y1="456.0" x2="828.6" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="848.4" y1="456.0" x2="848.4" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="868.2" y1="456.0" x2="868.2" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
 <line x1="888.0" y1="456.0" x2="888.0" y2="632.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="729.5" y="650.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="middle" font-weight="normal" style="">trailing 7 days</text>
-<polyline points="571.0,529.7 592.1,514.0 613.3,514.0 634.4,514.0 655.5,508.7 676.7,508.7 697.8,508.7 718.9,503.5 740.1,493.0 761.2,487.7 782.3,487.7 803.5,506.1 824.6,500.9 845.7,514.0 866.9,506.1 888.0,498.2" fill="none" stroke="#4a3aa7" stroke-width="2.1" stroke-opacity="0.95" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="888.0" cy="498.2" r="3.4" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.5"/>
-<polyline points="571.0,587.4 592.1,587.4 613.3,587.4 634.4,584.8 655.5,592.7 676.7,597.9 697.8,584.8 718.9,582.2 740.1,582.2 761.2,582.2 782.3,576.9 803.5,592.7 824.6,592.7 845.7,582.2 866.9,576.9 888.0,584.8" fill="none" stroke="#4a3aa7" stroke-width="2.1" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="888.0" cy="584.8" r="3.4" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.5"/>
-<line x1="890.0" y1="498.2" x2="895.0" y2="498.2" stroke="#c3c2b7" stroke-width="1"/>
-<text x="898.0" y="501.7" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Data · Extraction  5.1%</text>
-<line x1="890.0" y1="584.8" x2="895.0" y2="584.8" stroke="#c3c2b7" stroke-width="1"/>
-<text x="898.0" y="588.3" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Data · Transformation  1.8%</text>
+<polyline points="571.0,529.7 590.8,514.0 610.6,514.0 630.4,514.0 650.2,508.7 670.1,508.7 689.9,508.7 709.7,503.5 729.5,493.0 749.3,487.7 769.1,487.7 788.9,506.1 808.8,500.9 828.6,514.0 848.4,506.1 868.2,498.2 888.0,503.5" fill="none" stroke="#4a3aa7" stroke-width="2.1" stroke-opacity="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="888.0" cy="503.5" r="3.4" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.5"/>
+<polyline points="571.0,587.4 590.8,587.4 610.6,587.4 630.4,584.8 650.2,592.7 670.1,597.9 689.9,584.8 709.7,582.2 729.5,582.2 749.3,582.2 769.1,576.9 788.9,592.7 808.8,592.7 828.6,582.2 848.4,576.9 868.2,584.8 888.0,592.7" fill="none" stroke="#4a3aa7" stroke-width="2.1" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="888.0" cy="592.7" r="3.4" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.5"/>
+<line x1="890.0" y1="503.5" x2="895.0" y2="503.5" stroke="#c3c2b7" stroke-width="1"/>
+<text x="898.0" y="507.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Data · Extraction  4.9%</text>
+<line x1="890.0" y1="592.7" x2="895.0" y2="592.7" stroke="#c3c2b7" stroke-width="1"/>
+<text x="898.0" y="596.2" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#52514e" text-anchor="start" font-weight="normal" style="">Data · Transformation  1.5%</text>
 <text x="571.0" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">08-31</text>
-<text x="613.3" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">09-07</text>
-<text x="655.5" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">09-21</text>
-<text x="697.8" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">10-05</text>
-<text x="888.0" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">12-07</text>
-<text x="24.0" y="760.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">Agent workflow execution is still the largest single workload at 22.8%. General tasks are 29% of tokens; Data is 7%.</text>
+<text x="610.6" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">09-07</text>
+<text x="650.2" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">09-21</text>
+<text x="689.9" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">10-05</text>
+<text x="888.0" y="672.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9" fill="#898781" text-anchor="middle" font-weight="normal" style="font-variant-numeric: tabular-nums;">12-14</text>
+<text x="24.0" y="760.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">Agent workflow execution is still the largest single workload at 24.4%. General tasks are 27% of tokens; Data is 6%.</text>
 <text x="24.0" y="782.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="10" fill="#898781" text-anchor="start" font-weight="normal" style="">A flat line is a finding: most workloads moved by a few points over the record. The classification endpoint restates a trailing week, so the latest capture is the current view.</text>
-<text x="24.0" y="812.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="start" font-weight="normal" style="">Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-07. Licensed under CC BY 4.0.</text>
+<text x="24.0" y="812.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="9.5" fill="#898781" text-anchor="start" font-weight="normal" style="">Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-14. Licensed under CC BY 4.0.</text>
 </svg>
